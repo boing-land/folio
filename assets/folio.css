@@ -1,3 +1,4 @@
+@import url("print-buttons.css");
 /* Folio · boing.land/folio/ (13 Dec 2026). Loaded by the Folio page only. The lookbook maker in the Boing look:
    the site's own type, sentence-case labels, Apple-style switches, the burnt umber of the logo's framed work as the accent.
    The lookbook pages themselves (the preview) are drawn by folio.js exactly as they print. */
@@ -129,3 +130,10 @@
  .sg-go .btn{justify-content:center;min-height:52px}
  .sg-go p{max-width:none}
 }
+
+/* Download or print the same finished document. */
+.sg-go.sg-output{flex-direction:column;align-items:stretch;gap:12px}
+.sg-output p{max-width:none}
+@media(max-width:359px){.app-folio header nav{gap:10px;font-size:14px}}
+#fo-confirm .fo-link{display:inline-flex;align-items:center;min-height:40px;padding-inline:6px}
+#fo-confirm{color:#515154}
